@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===================== TOP HEADER ===================== -->
+    <header class="top-bar">
+
+        <div class="top-bar-inner">
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <div class="brand-text">
+                    <h1>What's For Dinner</h1>
+                    <p>Your daily meal inspiration</p>
+                </div>
+
+            </div>
+
+
+            <div class="top-icons">
+                <i class="fa-solid fa-bookmark"></i>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <i class="fa-solid fa-gear"></i>
+
+                <div class="user-avatar">
+                    <img src="avatar-4.jpg" alt="User avatar">
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ===================== MAIN RECIPE CARD ===================== -->
+    <main class="recipe-card">
+
+        <!-- ---------- Left side: image + quick info ---------- -->
+        <section class="recipe-left">
+
+            <img id="recipe-image" class="recipe-image" src="" alt="Recipe photo">
+
+            <!-- Rating badge on top of the image -->
+            <div class="rating-badge">
+                <i class="fa-solid fa-star"></i>
+                <strong id="recipe-rating">4.6</strong>
+                <span id="recipe-reviews">(278 reviews)</span>
+            </div>
+
+            <!-- Prep / cook / servings box at the bottom of the image -->
+            <div class="quick-info">
+
+                <div class="info-item">
+                    <i class="fa-solid fa-clock orange-icon"></i>
+                    <small>Prep Time</small>
+                    <strong id="recipe-prep">15 min</strong>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-fire-burner red-icon"></i>
+                    <small>Cook Time</small>
+                    <strong id="recipe-cook">20 min</strong>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-users blue-icon"></i>
+                    <small>Servings</small>
+                    <strong id="recipe-servings">4 people</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ---------- Right side: recipe details ---------- -->
+        <section class="recipe-right">
+
+            <!-- Difficulty + cuisine tags -->
+            <div class="tags">
+                <span class="tag tag-green" id="recipe-difficulty">Easy</span>
+                <span class="tag tag-blue" id="recipe-cuisine">American</span>
+            </div>
+
+            <!-- Title row with the two round buttons -->
+            <div class="title-row">
+
+                <h2 id="recipe-title">Beef Tacos</h2>
+
+                <div class="title-buttons">
+                    <div class="round-btn">
+                        <i class="fa-solid fa-bookmark"></i>
+                    </div>
+                    <div class="round-btn">
+                        <i class="fa-solid fa-share-nodes"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Short description -->
+            <p class="recipe-description" id="recipe-description">Flavorful Mexican tacos with seasoned ground beef</p>
+
+            <!-- Red warning (only shows when the recipe takes more than 45 min) -->
+            <div class="time-warning hidden" id="time-warning">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <div>
+                    <h4>Extended Preparation Time</h4>
+                    <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                </div>
+
+            </div>
+
+            <!-- Tabs -->
+            <div class="tabs">
+
+                <button class="tab-button active" data-tab="ingredients">
+                    <i class="fa-solid fa-list-check"></i>
+                    Ingredients
+                </button>
+
+                <button class="tab-button" data-tab="instructions">
+                    <i class="fa-solid fa-book-open"></i>
+                    Instructions
+                </button>
+
+                <button class="tab-button" data-tab="nutrition">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    Nutrition
+                </button>
+
+                <button class="tab-button" data-tab="tips">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    Chef's Tips
+                </button>
+
+            </div>
+
+            <!-- Tab content (the lists are filled by script.js) -->
+            <div class="tab-content">
+
+                <div class="tab-panel ingredients-panel active" id="ingredients"></div>
+
+                <div class="tab-panel instructions-panel" id="instructions"></div>
+
+                <div class="tab-panel nutrition-panel" id="nutrition"></div>
+
+                <div class="tab-panel tips-panel" id="tips"></div>
+
+            </div>
+
+            <!-- Bottom button -->
+            <div class="card-footer">
+
+                <button class="new-recipe-btn" id="new-recipe-btn">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                    Try Another Recipe
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript file (at the end so the page loads first) -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
